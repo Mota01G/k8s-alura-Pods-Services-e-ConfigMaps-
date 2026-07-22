@@ -3,4 +3,4 @@ kind: ConfigMap
 metadata:
     name: portal-configmap
 data:
-    IP_SISTEMA: https://192.168.49.2:3001
+    IP_SISTEMA: https://192.168.49.2:3001ku
